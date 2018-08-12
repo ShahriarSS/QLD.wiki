@@ -1,1 +1,1 @@
-This Page explains the Preparation page of this software
+This Page explains the Preparation page of this software. You can see the Image of the page [here](../tree/master/Screenshots/screenshot3.png).
