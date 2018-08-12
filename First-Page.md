@@ -1,4 +1,4 @@
-This page explains the first page of the software.
+This page explains the first page of the software. You can see the Image of the page at the bottom.
 In the software's first page you are asked to enter 4 paths. 
 
 first You have to enter Qt's Build Directory. This is the directory that contains a build of the Qt library. in this directory there are some directories like bin and lib and qml and the bin directory contains qmake executable. 
