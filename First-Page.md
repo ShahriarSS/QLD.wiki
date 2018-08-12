@@ -14,4 +14,4 @@ If you check the CheckBox at the bottom of the page then the Executable File Pat
 
 If you choose to compile the project you will see the compile output next, Or if you don't you will see the Preparation Page next.
 
-[page](../tree/master/Screenshots/screenshot1.png)
+![page](../tree/master/Screenshots/screenshot1.png)
