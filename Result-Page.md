@@ -1,1 +1,1 @@
-This page explains the Result page of the software
+This page explains the Result page of the software. You can see the Image of the page [here](../tree/master/Screenshots/screenshot1.png).
