@@ -1,4 +1,4 @@
-This page explains the first page of the software. You can see the Image of the page at the bottom.
+This page explains the first page of the software. You can see the Image of the page [here](../tree/master/Screenshots/screenshot1.png).
 
 In the software's first page you are asked to enter 4 paths. 
 
@@ -13,5 +13,3 @@ And finally you have to enter the Output Directory. This is the directory that y
 If you check the CheckBox at the bottom of the page then the Executable File Path section disappears and the executable file is make from compiling the project.
 
 If you choose to compile the project you will see the compile output next, Or if you don't you will see the Preparation Page next.
-
-![page](../tree/master/Screenshots/screenshot1.png)
